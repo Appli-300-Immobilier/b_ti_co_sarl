@@ -1,12 +1,12 @@
-# To-Do List for B�ti-�co.Sarl Website
+# To-Do List for Béti-éco.Sarl Website
 
 ## Project Overview
-- **Company Name:** B�ti-�co.Sarl
+- **Company Name:** Béti-éco.Sarl
 - **Directory:** b_ti_co_sarl
 - **Address/Contact:** 
-  - B�ti-�co. Sarl, fond�e en 2017, est votre partenaire de confiance dans le b�timent. Sp�cialis�s en conception, r�novation et gestion de chantiers, nous allions expertise et durabilit�. Notre �quipe passionn�e transforme vos projets en r�alisations unique.
+  - Béti-éco. Sarl, fondée en 2017, est votre partenaire de confiance dans le bétiment. Spécialisés en conception, rénovation et gestion de chantiers, nous allions expertise et durabilité. Notre ééééquipe passionnée transforme vos projets en réalisations unique.
   - 
-  - Page � Produit/service � Am�lioration de l�habitat � D�coration d�int�rieur
+  - Page é Produit/service é Amélioration de léhabitat é Décoration déintérieur
   - 
   - Village_Ndog-passi 2_Carrefour Chefferie, Douala, Cameroon
   - 
@@ -29,7 +29,7 @@
 ### 2. Configuration
 - [ ] Update package.json:
   - Name: b-ti-co-sarl  - Version: 0.1.0- [ ] Update index.html:
-  - Title: B�ti-�co.Sarl  - Meta description: ...
+  - Title: Béti-éco.Sarl  - Meta description: ...
 ### 3. Branding & Content
 - [ ] **Logo:** 
   - Source: Create a placeholder logo  - Action: Copy to src/assets/logo.png (or svg).
@@ -45,7 +45,7 @@ theme.extend.colors.primary to match the brand.
 
 ### 4. Content Integration
 - [ ] **Home Page (src/pages/public/Home.jsx):
-  - Replace the hero title with "B�ti-�co.Sarl".
+  - Replace the hero title with "Béti-éco.Sarl".
   - Update the subtitle with: "".
   - Update "Featured Products" if specific images/products are provided (currently using mock data).
 - [ ] **About Page (src/pages/public/About.jsx):
